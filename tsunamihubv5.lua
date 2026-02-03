@@ -97,4 +97,3 @@ BaseBtn.MouseButton1Click:Connect(function()
     local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
     if root then root.CFrame = CFrame.new(-45, 5, -50) end -- أمام البائع
 end)
-
